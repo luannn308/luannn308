@@ -2,7 +2,7 @@
 
 **Full Stack Developer** (Node.js / TypeScript / React.js / Next.js / MongoDB) with 2+ years of production experience building multi-market web applications across Vietnam, Japan, and Thailand.
 
-- 🔭 Currently building **[Board Game Scoring](https://homeboard.fun)** — a Multi-Tenant SaaS platform for board game clubs (Next.js 14, TypeScript, Express, MongoDB, Socket.IO, Cloudflare R2)
+- 🔭 Featured Project: **[Board Game Scoring Platform](https://github.com/luannn308/board-game-scoring-platform)** ([Live DEV Demo](https://dev.homeboard.fun)) — a Multi-Tenant SaaS platform for board game clubs (Next.js, TypeScript, Express, MongoDB, Socket.IO, Cloudflare R2)
 - 🌱 Focusing on backend performance optimization, clean architecture, and AI-assisted engineering workflows
 - 🌏 Languages: Vietnamese (Native), English (Technical), Japanese (NAT-TEST N3)
 - 📫 Reach me: **luannn308@gmail.com** | [LinkedIn](https://www.linkedin.com/in/luannn308/)
